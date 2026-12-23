@@ -2,7 +2,7 @@
 
 ## Overview
 
-Projects for the DE10-Nano development board (Intel Cyclone V SoC FPGA) to test data transfers from FPGA to HPS.
+Projects for the DE10-Nano development board to test data transfers from FPGA to HPS.
 
 ## Data buses
 
